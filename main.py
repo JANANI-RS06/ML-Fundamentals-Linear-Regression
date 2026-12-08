@@ -136,3 +136,14 @@ print("\n===== Simple Linear Regression Results =====")
 print("Feature used: Alcohol")
 print("Test MSE:", round(simple_mse, 4))
 print("Test R2 Score:", round(simple_r2, 4))
+
+print("\n===== Coefficient Comparison =====")
+
+print("Scratch Intercept:", model.theta[0])
+print("Sklearn Intercept:", sk_model.intercept_)
+
+print("\nScratch Coefficients:")
+print(model.theta[1:])
+
+print("\nSklearn Coefficients:")
+print(sk_model.coef_)
